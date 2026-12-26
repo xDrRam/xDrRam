@@ -8,6 +8,10 @@ I study Computer Systems Engineering at Tecnológico de La Laguna in Torreón, M
 
 **[ChatSimple](https://github.com/xDrRam/ChatSimple)** is a desktop chat for several users at once, built with C# and TCP sockets.
 
+**[Attendance Manager](https://github.com/xDrRam/PracticaAsistencia)** takes class attendance on Windows, with Excel import and database backups.
+
+**[Library Loans](https://github.com/xDrRam/Examen2)** lends and returns books, and uses transactions so the same book is never lent twice.
+
 ## Tools
 
 - **Languages:** C#, SQL, JavaScript
